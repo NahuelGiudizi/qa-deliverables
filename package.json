@@ -1,0 +1,15 @@
+{
+  "name": "qa-deliverables",
+  "private": true,
+  "version": "1.0.0",
+  "description": "QA templates, examples, and small automation scripts.",
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  },
+  "scripts": {
+    "gen:execution-report": "ts-node scripts/playwright-generate-execution-report.ts",
+    "seed:sql": "ts-node scripts/seed-loader-example.ts"
+  }
+}
